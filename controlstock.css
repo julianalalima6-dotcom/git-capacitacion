@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Montserrat", sans-serif;
+
+
+}
+
+body{
+border: 2px solid orange;
+width: 100%;
+height: 100vh;
+Display: flex;
+JUSTIFY-CONTENT: center;
+Align-items: center;
+
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    width: 800px;
+    border: 2px solid rgba(197, 90, 2, 0);
+    flex-direction: row;
+}
+
+.container-form{
+   
+    border: 2px solid rgb(116, 116, 116);
+    Width: 100%;
+    overflow: hidden;
+    
+}
+
+.container-form form{
+
+border : 2px solid rgba(228, 111, 8, 0.674);
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+transition: transform 0.5s ease-in-out;
+
+}
+
+.container-form h2{
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+
+.container-form .span{
+    margin-bottom: 20px;
+    color: rgb(148, 148, 148);
+    font-size: 15px;
+
+}
+.container-form .Inicio{
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    cursor: pointer;
+    justify-content: left;
+    position: absolute;
+   top: 10px;
+   left: 10px;
+
+
+}
+.container-form form {
+    position: relative;
+}
+
+
+.container-input {
+    width: 300px;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #EEEEEE;
+}
+
+.container-input input{
+   
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    background-color: inherit;
+}
+
+.container form a{
+    text-decoration: none;
+    color: rgba(105, 105, 105, 0.732);
+    font-size: 15px;
+    margin-bottom: 20px;
+} 
+
+button{
+    width: 170px;
+    height: 45px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    background-color: rgb(186, 81, 6);
+    color: white;
+    
+}
+
+
+.sign-up{
+    transform: translateX(-100%);
+}
+
+.container.toggle .sign-in{
+    transform: translateX(100%);
+}
+
+.container.toggle .sign-up{
+    transform: translateX(0);
+}
