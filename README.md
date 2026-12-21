@@ -1,2 +1,2 @@
-CONTROL STOCK
-
+# controlstock 
+# Proyecto personal para practicar Git. 
